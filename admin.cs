@@ -16,5 +16,21 @@ namespace BookMS
         {
             InitializeComponent();
         }
+
+        private void menuStrip1_ItemClicked(object sender, ToolStripItemClickedEventArgs e)
+        {
+
+        }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void bookManagementToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            admin2 admin2Form = new admin2();
+            admin2Form.ShowDialog();
+        }
     }
 }
