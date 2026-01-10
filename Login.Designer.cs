@@ -100,6 +100,7 @@
             this.button2.TabIndex = 5;
             this.button2.Text = "Sign up";
             this.button2.UseVisualStyleBackColor = true;
+            this.button2.Click += new System.EventHandler(this.button2_Click);
             // 
             // radioButtonadmin
             // 
@@ -126,7 +127,7 @@
             this.textBox2.Size = new System.Drawing.Size(148, 28);
             this.textBox2.TabIndex = 8;
             // 
-            // Form1
+            // Login
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 18F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -140,7 +141,7 @@
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
-            this.Name = "Form1";
+            this.Name = "Login";
             this.Text = "LOGIN";
             this.Load += new System.EventHandler(this.Form1_Load);
             this.ResumeLayout(false);

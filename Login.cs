@@ -100,5 +100,12 @@ namespace BookMS
                 }
             }
         }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            signup su = new signup();
+            su.ShowDialog();
+        }
+       
     }
 }
