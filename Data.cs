@@ -8,7 +8,7 @@ namespace BookMS
 {
      class Data
     {
-        public static string UID = "", UNAME = "";
+        public static string UID = "", UNAME = "default";
 
     }
 }
