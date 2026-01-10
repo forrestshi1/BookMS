@@ -24,7 +24,6 @@ namespace BookMS
 
         private void button1_Click(object sender, EventArgs e)
         {
-
             addbook();
         }
         public void addbook()
@@ -35,6 +34,7 @@ namespace BookMS
             if (n > 0)
             {
                 MessageBox.Show("Book added successfully!");
+
             }
             else
             {

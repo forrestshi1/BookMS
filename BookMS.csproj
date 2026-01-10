@@ -133,6 +133,12 @@
     <Compile Include="admin2_add.Designer.cs">
       <DependentUpon>admin2_add.cs</DependentUpon>
     </Compile>
+    <Compile Include="admin2_change.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="admin2_change.Designer.cs">
+      <DependentUpon>admin2_change.cs</DependentUpon>
+    </Compile>
     <Compile Include="Dao.cs" />
     <Compile Include="Data.cs" />
     <Compile Include="Login.cs">
@@ -157,6 +163,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="admin2_add.resx">
       <DependentUpon>admin2_add.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin2_change.resx">
+      <DependentUpon>admin2_change.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Login.resx">
       <DependentUpon>Login.cs</DependentUpon>
