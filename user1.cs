@@ -24,14 +24,14 @@ namespace BookMS
 
         private void viewAndBorrowToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            this.Hide();
+            //this.Hide();
             user_view userViewForm = new user_view();
             userViewForm.ShowDialog();
         }
 
         private void backToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            this.Hide();
+            //this.Hide();
             user_back userBackForm = new user_back();
             userBackForm.ShowDialog();
         }
